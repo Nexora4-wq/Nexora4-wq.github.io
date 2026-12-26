@@ -1,5 +1,5 @@
 // ضع رقم واتساب الخاص بالشركة: رمز الدولة ثم الرقم، بدون + وبدون مسافات
-const WHATSAPP_NUMBER = "+23585091617";
+const WHATSAPP_NUMBER = "23585091617";
 
 document.documentElement.classList.add("js");
 
@@ -81,3 +81,11 @@ if (contactForm) {
         window.location.href = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text);
     });
 }
+document.querySelectorAll('a[href="#services"]').forEach(function (link) {
+  link.addEventListener('click', function (e) {
+    e.preventDefault();
+    const section = document.getElementById('services');
+    section.classList.add('show');
+    section.scrollIntoView({ behavior: 'smooth' });
+  });
+});
