@@ -102,3 +102,5 @@ footer p { color: #8998ad; font-size: 13px; }
     .hero h1 { font-size: 30px; }
     .hero p { font-size: 16px; }
 }
+#services { display: none; }
+#services.show { display: block; }
