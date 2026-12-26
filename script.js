@@ -89,3 +89,10 @@ document.querySelectorAll('a[href="#services"]').forEach(function (link) {
     section.scrollIntoView({ behavior: 'smooth' });
   });
 });
+if (location.hash === '#services') {
+  const s = document.getElementById('services');
+  if (s) {
+    s.classList.add('show');
+    s.scrollIntoView();
+  }
+}
