@@ -1,0 +1,104 @@
+/* ===== إعدادات عامة ===== */
+:root {
+    --bg: #080d1b;
+    --bg2: #0c1425;
+    --card: #14233b;
+    --line: #263e5e;
+    --blue: #1687df;
+    --light: #55b8ff;
+    --text: #c4d0e0;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: sans-serif; background: var(--bg); color: white; direction: rtl; min-height: 100vh; }
+section, header { scroll-margin-top: 90px; }
+
+/* ===== الشريط العلوي ===== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px 8%;
+    background: var(--bg);
+    border-bottom: 1px solid #24334d;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.logo { font-size: 27px; font-weight: bold; color: var(--light); letter-spacing: 2px; text-decoration: none; }
+nav { display: flex; gap: 25px; }
+nav a { color: #d0d9e8; text-decoration: none; font-size: 15px; }
+nav a:hover, nav a.active { color: var(--light); }
+#menuBtn { display: none; background: none; border: 0; color: white; font-size: 28px; cursor: pointer; }
+
+/* ===== الواجهة الرئيسية ===== */
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+    background: radial-gradient(circle at center, #18365e, var(--bg) 70%);
+    animation: fadeIn 1s ease;
+}
+.hero h1 { font-size: 42px; color: var(--light); margin-bottom: 25px; }
+.hero p { color: var(--text); font-size: 18px; line-height: 2; max-width: 500px; margin-bottom: 30px; }
+.btn { background: var(--blue); color: white; text-decoration: none; padding: 14px 30px; border-radius: 8px; font-weight: bold; transition: 0.3s; }
+.btn:hover { background: var(--light); transform: translateY(-3px); }
+
+/* ===== الأقسام ===== */
+.services, .about, .portfolio, .faq, .contact { padding: 80px 8%; text-align: center; }
+.services, .portfolio { background: var(--bg2); }
+h2 { color: var(--light); font-size: 30px; margin-bottom: 20px; }
+.services-intro, .portfolio-intro, .contact > p { color: #bdc9d9; margin-bottom: 35px; line-height: 2; }
+.about p { max-width: 650px; margin: auto; color: var(--text); line-height: 2.2; font-size: 17px; }
+
+/* ===== البطاقات ===== */
+.service-container, .portfolio-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px; }
+.service-card, .project-card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 25px 20px; transition: 0.3s; }
+.service-card:hover, .project-card:hover { transform: translateY(-8px); border-color: var(--light); box-shadow: 0 10px 30px rgba(85,184,255,0.15); }
+.service-card h3, .project-card h3 { color: var(--light); margin-bottom: 12px; font-size: 20px; }
+.service-card p, .project-card p { color: #d0d9e8; line-height: 2; font-size: 15px; }
+.more { display: inline-block; margin-top: 15px; color: var(--light); text-decoration: none; }
+.project-image { height: 140px; border-radius: 10px; background: linear-gradient(135deg, #18365e, var(--blue)); display: flex; align-items: center; justify-content: center; font-size: 35px; font-weight: bold; margin-bottom: 20px; }
+
+/* ===== أزرار التصفية ===== */
+.filters { display: flex; justify-content: center; gap: 10px; margin-bottom: 30px; }
+.filters button { background: var(--card); color: white; border: 1px solid var(--line); border-radius: 20px; padding: 8px 20px; cursor: pointer; }
+.filters button.active { background: var(--blue); }
+
+/* ===== الأسئلة الشائعة ===== */
+.faq details { max-width: 650px; margin: 0 auto 12px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; text-align: right; }
+.faq summary { cursor: pointer; color: var(--light); }
+.faq details p { margin-top: 12px; color: var(--text); line-height: 1.9; }
+
+/* ===== نموذج التواصل ===== */
+#contactForm { max-width: 500px; margin: auto; display: flex; flex-direction: column; gap: 18px; }
+#contactForm input, #contactForm textarea { width: 100%; padding: 15px; border: 1px solid var(--line); border-radius: 9px; background: var(--card); color: white; font-size: 16px; font-family: sans-serif; }
+#contactForm textarea { min-height: 130px; resize: vertical; }
+#contactForm button { padding: 15px; border: none; border-radius: 9px; background: var(--blue); color: white; font-size: 17px; font-weight: bold; cursor: pointer; }
+#formMessage { margin-top: 20px; color: var(--light); }
+
+/* ===== التذييل وزر الأعلى ===== */
+footer { padding: 25px; text-align: center; background: #050914; border-top: 1px solid #24334d; }
+footer p { color: #8998ad; font-size: 13px; }
+#backToTop { position: fixed; bottom: 25px; left: 25px; width: 45px; height: 45px; border: none; border-radius: 50%; background: var(--blue); color: white; font-size: 25px; cursor: pointer; display: none; box-shadow: 0 4px 15px rgba(22,135,223,0.3); }
+
+/* ===== الحركات ===== */
+@keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
+.js .reveal { opacity: 0; }
+.js .reveal.show { opacity: 1; animation: fadeIn 0.8s ease; }
+.project-card.hidden { display: none; }
+
+/* ===== الهواتف ===== */
+@media (max-width: 600px) {
+    header { padding: 18px 20px; }
+    #menuBtn { display: block; }
+    nav { display: none; width: 100%; flex-direction: column; align-items: center; gap: 18px; padding-top: 18px; }
+    nav.open { display: flex; }
+    .hero h1 { font-size: 30px; }
+    .hero p { font-size: 16px; }
+}

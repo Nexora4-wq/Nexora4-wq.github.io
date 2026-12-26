@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NEXORA وكالة رقمية لتصميم المواقع والحلول التقنية.">
+    <title>NEXORA | المستقبل الرقمي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="home">
+        <a href="#home" class="logo">NEXORA</a>
+        <button id="menuBtn" type="button" aria-label="القائمة" aria-expanded="false">☰</button>
+        <nav id="navMenu">
+            <a href="#home">الرئيسية</a>
+            <a href="#services">خدماتنا</a>
+            <a href="#about">من نحن</a>
+            <a href="#portfolio">أعمالنا</a>
+            <a href="#contact">تواصل معنا</a>
+        </nav>
+    </header>
+
+    <main class="hero">
+        <h1>نصنع المستقبل الرقمي</h1>
+        <p>نحول أفكارك إلى تجارب رقمية مميزة. مرحباً بك في NEXORA.</p>
+        <a href="#services" class="btn">اكتشف خدماتنا</a>
+    </main>
+
+    <section class="services" id="services">
+        <h2>خدماتنا الرقمية</h2>
+        <p class="services-intro">نقدم حلولاً رقمية تساعد أعمالك على النمو.</p>
+        <div class="service-container">
+            <div class="service-card reveal">
+                <h3>تصميم المواقع</h3>
+                <p>نصمم مواقع عصرية وسريعة تناسب جميع الأجهزة.</p>
+                <a class="more" href="Pages/web-design.html">اعرف المزيد ←</a>
+            </div>
+            <div class="service-card reveal">
+                <h3>الحلول الرقمية</h3>
+                <p>نحول أفكارك إلى حلول رقمية عملية ومبتكرة.</p>
+                <a class="more" href="Pages/digital-solutions.html">اعرف المزيد ←</a>
+            </div>
+            <div class="service-card reveal">
+                <h3>واجهات المستخدم</h3>
+                <p>نصمم تجارب استخدام سهلة وجذابة.</p>
+                <a class="more" href="Pages/ui-design.html">اعرف المزيد ←</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>من نحن؟</h2>
+        <p class="reveal">NEXORA وكالة رقمية تهدف إلى تقديم حلول تقنية وإبداعية تساعد الشركات والأفراد على بناء حضور رقمي مميز. نؤمن بأن كل فكرة تستحق أن تتحول إلى تجربة رقمية استثنائية.</p>
+    </section>
+
+    <section class="portfolio" id="portfolio">
+        <h2>أعمالنا</h2>
+        <p class="portfolio-intro">نماذج من المواقع التي يمكننا تطويرها.</p>
+        <div class="filters">
+            <button type="button" class="active" data-filter="all">الكل</button>
+            <button type="button" data-filter="site">مواقع</button>
+            <button type="button" data-filter="shop">متاجر</button>
+        </div>
+        <div class="portfolio-container">
+            <div class="project-card reveal" data-type="site">
+                <div class="project-image">01</div>
+                <h3>موقع مطعم</h3>
+                <p>موقع عصري للمطاعم.</p>
+            </div>
+            <div class="project-card reveal" data-type="shop">
+                <div class="project-image">02</div>
+                <h3>متجر إلكتروني</h3>
+                <p>عرض المنتجات بطريقة احترافية.</p>
+            </div>
+            <div class="project-card reveal" data-type="site">
+                <div class="project-image">03</div>
+                <h3>موقع شركة</h3>
+                <p>واجهة تعريفية للأعمال.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq">
+        <h2>أسئلة شائعة</h2>
+        <details class="reveal">
+            <summary>كم يستغرق تنفيذ الموقع؟</summary>
+            <p>يعتمد على حجم المشروع، ونحدد المدة بعد معرفة التفاصيل.</p>
+        </details>
+        <details class="reveal">
+            <summary>هل يعمل الموقع على الهاتف؟</summary>
+            <p>نعم، نصمم المواقع لتناسب الهواتف والحواسيب.</p>
+        </details>
+        <details class="reveal">
+            <summary>كيف أطلب موقعاً؟</summary>
+            <p>املأ نموذج التواصل وسيصلنا طلبك على واتساب.</p>
+        </details>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>تواصل معنا</h2>
+        <p>هل لديك مشروع؟ دعنا نساعدك في تنفيذه.</p>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="اسمك" required>
+            <input type="email" id="email" placeholder="بريدك الإلكتروني" required>
+            <textarea id="message" placeholder="اكتب رسالتك هنا" required></textarea>
+            <button type="submit">إرسال عبر واتساب</button>
+        </form>
+        <p id="formMessage"></p>
+    </section>
+
+    <footer>
+        <p>© <span id="year">2026</span> NEXORA. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <button id="backToTop" type="button" title="العودة للأعلى">↑</button>
+
+    <!-- السكريبت يكون دائماً في الآخر، بعد كل العناصر -->
+    <script src="script.js"></script>
+</body>
+</html>
